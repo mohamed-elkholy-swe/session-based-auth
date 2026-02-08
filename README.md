@@ -1,4 +1,4 @@
-# Events App
+# Session Based Authentication (Events App)
 
 ## Setup
 
